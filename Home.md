@@ -1,10 +1,10 @@
-Welcome to awsm-sauce!
+# Welcome to awsm-sauce!
 
-Concept:
+## Concept
 
 The idea is to create an open source framework to have modular code blocks ready to put together via a codeless UI for non-developers.
 
-Scope:
+## Scope
 
 The scope will be focused on utilizing the Amazon Web Services capabilities to deliver fully functional apps. The features will include:
 - Authentication (via Cognito)
@@ -17,7 +17,7 @@ The scope will be focused on utilizing the Amazon Web Services capabilities to d
 - billing estimator
 - deploy and manage
 
-Potential apps:
+## Potential apps
 
 Pre-build app templates for
 - CRM
